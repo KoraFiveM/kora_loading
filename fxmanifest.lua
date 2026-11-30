@@ -30,7 +30,7 @@ files {
     'locales/*.lua',
     -- Synced copies of kora_theme's theme.js, theme.json and fonts/ folder, so
     -- colours and fonts apply before the cfx-nui-kora_theme origin answers.
-    -- Refresh with tools/sync-theme.mjs, never by hand.
+    -- Refresh with .workspace/tools/sync-theme.mjs, never by hand.
     'html/kora_theme/**',
     'html/media/*',
 }

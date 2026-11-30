@@ -12,9 +12,9 @@ The screen has no colour settings of its own. Colours and fonts come from `kora_
 After changing `kora_theme/theme.json` or updating `kora_theme`, run:
 
 ```bash
-node tools/sync-theme.mjs            # copy from kora_theme
-node tools/sync-theme.mjs --check    # exit 1 if the copies are stale
-node tools/sync-theme.mjs path/to/kora_theme
+node .workspace/tools/sync-theme.mjs            # copy from kora_theme
+node .workspace/tools/sync-theme.mjs --check    # exit 1 if the copies are stale
+node .workspace/tools/sync-theme.mjs path/to/kora_theme
 ```
 
 Without a path the tool looks for `kora_theme` next to this resource, then in a sibling `[standalone]` folder, then one level further up. It exits with code 2 if none is found. The copy also removes files in `html/kora_theme/fonts/` that no longer exist in `kora_theme`. Do not edit `html/kora_theme/` by hand.

@@ -1,6 +1,6 @@
 # kora_loading agent guide
 
-`kora_loading` is a Kora loadscreen resource: a `kora_theme`-styled loading page with server name, tips, progress bar, wallpaper/clip playlist and a music player, dismissed manually once the character has loaded. Layout: `fxmanifest.lua`, `config.lua` (config and kora_lib schema), `payload.lua` (settings table sent to the page), `server.lua` (handover while connecting), `client.lua` (NUI callbacks and shutdown), `fft_hooks.lua` (optional FFT hooks), `html/` (page, sync page, media, synced `kora_theme/` copy), `tools/sync-theme.mjs` and `tests/` (kora_qa feature files).
+`kora_loading` is a Kora loadscreen resource: a `kora_theme`-styled loading page with server name, tips, progress bar, wallpaper/clip playlist and a music player, dismissed manually once the character has loaded. Layout: `fxmanifest.lua`, `config.lua` (config and kora_lib schema), `payload.lua` (settings table sent to the page), `server.lua` (handover while connecting), `client.lua` (NUI callbacks and shutdown), `fft_hooks.lua` (optional FFT hooks), `html/` (page, sync page, media, synced `kora_theme/` copy), `.workspace/tools/sync-theme.mjs` and `tests/` (kora_qa feature files).
 
 ## Documentation
 
@@ -12,7 +12,7 @@ Docs rules: plain Markdown with `title`/`sidebar_position` front matter (no `id`
 
 ## Shared contribution standards
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before editing. Humans and agents follow
+Read [CONTRIBUTING.md](.github/CONTRIBUTING.md) before editing. Humans and agents follow
 the same Kora standards and self-contained local Lua checks. Preserve the domain
 constraints above and in module guides; record policy conflicts explicitly.
 

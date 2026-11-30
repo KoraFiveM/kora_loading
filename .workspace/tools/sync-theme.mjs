@@ -5,13 +5,13 @@
 // fonts/ folder into html/kora_theme/ so the page can derive the exact same tokens
 // and render the exact same fonts locally. Nothing is edited by hand.
 //
-//   node tools/sync-theme.mjs [path/to/kora_theme]          copy the files
-//   node tools/sync-theme.mjs --check [path/to/kora_theme]  exit 1 if the copies are stale
+//   node .workspace/tools/sync-theme.mjs [path/to/kora_theme]          copy the files
+//   node .workspace/tools/sync-theme.mjs --check [path/to/kora_theme]  exit 1 if the copies are stale
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const args = process.argv.slice(2);
 const check = args.includes("--check");
 const given = args.find((arg) => !arg.startsWith("--"));
