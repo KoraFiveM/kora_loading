@@ -12,3 +12,13 @@
 A `kora_theme`-styled loading screen for FiveM.
 
 Full documentation: see [docs/](docs/index.md).
+
+## Install
+
+1. Install with the [Kora installer](https://github.com/KoraFiveM/kora-installer) or the [txAdmin recipe](https://github.com/KoraFiveM/txAdminRecipe), or copy this folder into your `resources` directory.
+2. Make sure its dependencies start first: `kora_theme`, `kora_lib`.
+3. Add `ensure kora_loading` to your `server.cfg`.
+
+## Configuration
+
+Settings live in `shared/config.lua`. Debug output is off by default.
