@@ -27,7 +27,7 @@ If the game blocks autoplay, the clip plays muted and the sound button shows as 
 
 ## Colours or fonts are stale
 
-Run `node tools/sync-theme.mjs --check`, then without `--check` to refresh. See [Theme](./theme.md). After editing `html/app.js` or `html/style.css`, bump the `?v=` value in `html/index.html`.
+Run `node .workspace/tools/sync-theme.mjs --check`, then without `--check` to refresh. See [Theme](./theme.md). After editing `html/app.js` or `html/style.css`, bump the `?v=` value in `html/index.html`.
 
 ## Wallpaper missing
 

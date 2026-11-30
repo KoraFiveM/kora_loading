@@ -27,7 +27,7 @@ Kora Loading is a `kora_theme`-styled loading screen (`loadscreen 'html/index.ht
    client_scripts { 'client.lua' }
    ```
 
-3. **Theme sync** — The `html/kora_theme/**` files bundled in this resource (theme.js, theme.json, fonts/) are synced copies of `kora_theme`'s own files, refreshed by `tools/sync-theme.mjs` — never edit them by hand. They exist so colours/fonts apply immediately, before the `cfx-nui-kora_theme` NUI origin would otherwise answer.
+3. **Theme sync** — The `html/kora_theme/**` files bundled in this resource (theme.js, theme.json, fonts/) are synced copies of `kora_theme`'s own files, refreshed by `.workspace/tools/sync-theme.mjs` — never edit them by hand. They exist so colours/fonts apply immediately, before the `cfx-nui-kora_theme` NUI origin would otherwise answer.
 
 4. **Media files** — Put any custom background images/video/music under `html/media/` and reference them by a relative path (e.g. `media/city.jpg`) in `config.lua`, or use a full `https://` URL for either.
 
