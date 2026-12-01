@@ -29,7 +29,7 @@ Current version: see `version` in `fxmanifest.lua`.
 - `payload.lua` - builds the settings table sent to the page.
 - `server.lua` - hands the settings to the page while the player connects.
 - `client.lua` - NUI callbacks and the loadscreen shutdown.
-- `fft_hooks.lua` - optional test hooks, inert by default.
+- `client/fft_hooks.lua` - optional test hooks, inert by default.
 - `html/` - the page (`index.html`, `app.js`, `style.css`), the hidden in-game sync page (`sync.html`, `sync.js`), `media/` and the synced `kora_theme/` copy.
 - `.workspace/tools/sync-theme.mjs` - refreshes the synced theme copy.
 - `tests/` - `kora_qa` feature files (manual scenarios).
