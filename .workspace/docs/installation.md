@@ -38,7 +38,7 @@ Kora Loading is a `kora_theme`-styled loading screen (`loadscreen 'html/index.ht
    ensure kora_loading
    ```
 
-   > `kora_lib` is also a declared dependency, so start it before `kora_loading` as well (see "Start order" below). The manifest excerpt in step 2 is abridged: the real `fxmanifest.lua` also lists `payload.lua` in `shared_scripts`, `server.lua` as a `server_script`, `fft_hooks.lua` in `client_scripts`, `ui_page 'html/sync.html'` and the `files` list.
+   > `kora_lib` is also a declared dependency, so start it before `kora_loading` as well (see "Start order" below). The manifest excerpt in step 2 is abridged: the real `fxmanifest.lua` also lists `payload.lua` in `shared_scripts`, `server.lua` as a `server_script`, `client/fft_hooks.lua` in `client_scripts`, `ui_page 'html/sync.html'` and the `files` list.
 
 ## Dependencies in detail
 

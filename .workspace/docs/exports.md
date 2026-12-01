@@ -5,7 +5,7 @@ sidebar_position: 9
 
 # Exports
 
-The resource has no exports for general use. `fft_hooks.lua` registers two for the FFT test runner, only when the server convar `fft_kora_hooks` is `true` (for example `setr fft_kora_hooks true`). Otherwise the script returns immediately.
+The resource has no exports for general use. `client/fft_hooks.lua` registers two for the FFT test runner, only when the server convar `fft_kora_hooks` is `true` (for example `setr fft_kora_hooks true`). Otherwise the script returns immediately.
 
 | Export | Side | Description |
 | --- | --- | --- |
