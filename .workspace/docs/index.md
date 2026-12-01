@@ -32,6 +32,5 @@ Current version: see `version` in `fxmanifest.lua`.
 - `client/fft_hooks.lua` - optional test hooks, inert by default.
 - `html/` - the page (`index.html`, `app.js`, `style.css`), the hidden in-game sync page (`sync.html`, `sync.js`), `media/` and the synced `kora_theme/` copy.
 - `.workspace/tools/sync-theme.mjs` - refreshes the synced theme copy.
-- `tests/` - `kora_qa` feature files (manual scenarios).
 
 The resource has no commands, no items, no database tables, no ACE permissions and no server-side net events.

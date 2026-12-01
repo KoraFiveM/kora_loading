@@ -1,6 +1,6 @@
 # kora_loading agent guide
 
-`kora_loading` is a Kora loadscreen resource: a `kora_theme`-styled loading page with server name, tips, progress bar, wallpaper/clip playlist and a music player, dismissed manually once the character has loaded. Layout: `fxmanifest.lua`, `config.lua` (config and kora_lib schema), `payload.lua` (settings table sent to the page), `server.lua` (handover while connecting), `client.lua` (NUI callbacks and shutdown), `client/fft_hooks.lua` (optional FFT hooks), `html/` (page, sync page, media, synced `kora_theme/` copy), `.workspace/tools/sync-theme.mjs` `.workspace/qa/` (kora_qa feature files) and `.workspace/docs/` (docs).
+`kora_loading` is a Kora loadscreen resource: a `kora_theme`-styled loading page with server name, tips, progress bar, wallpaper/clip playlist and a music player, dismissed manually once the character has loaded. Layout: `fxmanifest.lua`, `config.lua` (config and kora_lib schema), `payload.lua` (settings table sent to the page), `server.lua` (handover while connecting), `client.lua` (NUI callbacks and shutdown), `client/fft_hooks.lua` (optional FFT hooks), `html/` (page, sync page, media, synced `kora_theme/` copy), `.workspace/tools/sync-theme.mjs` and `.workspace/docs/` (docs).
 
 ## Documentation
 
