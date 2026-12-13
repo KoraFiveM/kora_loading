@@ -2,7 +2,9 @@
 -- only runs near the end of loading. So the page keeps its own copy (localStorage) for the next loading screen,
 -- and this hands it the current value: a #RRGGBB string, or false for the server default.
 local function playerTheme()
-    local ok, colour = pcall(function() return exports.kora_theme:getPlayerTheme() end)
+    local ok, colour = pcall(function()
+        return exports.kora_theme:getPlayerTheme()
+    end)
     return ok and type(colour) == 'string' and colour or false
 end
 
@@ -25,7 +27,9 @@ end)
 local hasShutdown = false
 
 local function shutdown()
-    if hasShutdown then return end
+    if hasShutdown then
+        return
+    end
     hasShutdown = true
     ShutdownLoadingScreen()
     ShutdownLoadingScreenNui()
