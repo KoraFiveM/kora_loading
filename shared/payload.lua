@@ -4,13 +4,17 @@ KoraLoading = KoraLoading or {}
 
 local function plainList(source)
     local out = {}
-    for _, value in ipairs(source or {}) do out[#out + 1] = value end
+    for _, value in ipairs(source or {}) do
+        out[#out + 1] = value
+    end
     return out
 end
 
 local function plainCopy(source)
     local out = {}
-    for key, value in pairs(source or {}) do out[key] = value end
+    for key, value in pairs(source or {}) do
+        out[key] = value
+    end
     return out
 end
 
